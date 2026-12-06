@@ -103,10 +103,6 @@ Scripts: MIT. MindTheGapps is distributed under its own terms — this project d
 
 ---
 
-*I genuinely don't know whether anyone else has written this up as a standalone project. If you did it earlier, fair enough — tell me and I'll credit you.*
-
----
-
 <a id="简体中文"></a>
 
 ## 简体中文
@@ -206,10 +202,6 @@ ADB=/path/to/platform-tools/adb ./sideload-gapps.sh /path/to/MindTheGapps-16.0.0
 
 ---
 
-*说真的，我不知道之前有没有人把这件事写成一个独立项目。如果你早就做过了，那算我孤陋寡闻——告诉我，我把你加上。*
-
----
-
 <a id="繁體中文中國台灣省"></a>
 
 ## 繁體中文（中國台灣省）
@@ -306,7 +298,3 @@ ADB=/path/to/platform-tools/adb ./sideload-gapps.sh /path/to/MindTheGapps-16.0.0
 ### 授權
 
 指令碼：MIT。MindTheGapps 遵循其自身條款——本專案不分發該 zip。
-
----
-
-*說真的，我不知道之前有沒有人把這件事寫成一個獨立專案。如果你早就做過了，那算我孤陋寡聞——告訴我，我把你加上。*
